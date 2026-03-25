@@ -1,0 +1,13 @@
+# Core LangChain
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+
+# Streamlit UI
+streamlit>=1.35.0
+
+# Excel export
+openpyxl>=3.1.2
+
+# Environment variable management
+python-dotenv>=1.0.0
